@@ -62,6 +62,46 @@ return [
             ]) : [],
         ],
 
+        'eeportal' => [
+            'driver' => 'mysql',
+            'url' => env('EEDB_URL'),
+            'host' => env('EEDB_HOST', '127.0.0.1'),
+            'port' => env('EEDB_PORT', '3306'),
+            'database' => env('EEDB_DATABASE', 'laravel'),
+            'username' => env('EEDB_USERNAME', 'root'),
+            'password' => env('EEDB_PASSWORD', ''),
+            'unix_socket' => env('EEDB_SOCKET', ''),
+            'charset' => env('EEDB_CHARSET', 'utf8mb4'),
+            'collation' => env('EEDB_COLLATION', 'utf8mb4_unicode_ci'),
+            'prefix' => '',
+            'prefix_indexes' => true,
+            'strict' => true,
+            'engine' => null,
+            'options' => extension_loaded('pdo_mysql') ? array_filter([
+                PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+            ]) : [],
+        ],
+
+        'server25' => [
+            'driver' => 'mariadb',
+            'url' => env('MCDB_URL'),
+            'host' => env('MCDB_HOST', '127.0.0.1'),
+            'port' => env('MCDB_PORT', '3306'),
+            'database' => env('MCDB_DATABASE', 'laravel'),
+            'username' => env('MCDB_USERNAME', 'root'),
+            'password' => env('MCDB_PASSWORD', ''),
+            'unix_socket' => env('MCDB_SOCKET', ''),
+            'charset' => env('MCDB_CHARSET', 'utf8mb4'),
+            'collation' => env('MCDB_COLLATION', 'utf8mb4_unicode_ci'),
+            'prefix' => '',
+            'prefix_indexes' => true,
+            'strict' => true,
+            'engine' => null,
+            'options' => extension_loaded('pdo_mysql') ? array_filter([
+                PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+            ]) : [],
+        ],
+
         'masterlist' => [
             'driver' => 'mysql',
             'url' => env('ADB_URL'),

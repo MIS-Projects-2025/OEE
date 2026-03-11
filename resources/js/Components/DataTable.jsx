@@ -150,7 +150,7 @@ export default function DataTable({
                     <button
                         key={page}
                         className={`join-item btn btn-sm ${
-                            page === current ? "btn-primary" : ""
+                            page === current ? "bg-gray-500 text-white" : ""
                         }`}
                         onClick={() => {
                             const pageLink = meta.links.find(
@@ -192,10 +192,10 @@ export default function DataTable({
                             { preserveState: true }
                         );
                     }}
-                    className="select select-sm w-[100px] py-0"
+                    className="select select-sm w-[100px] py-0 border-gray-500 "
                 >
                     {[10, 25, 50, 100].map((num) => (
-                        <option key={num} value={num}>
+                        <option key={num} value={num} className="hover:bg-gray-500">
                             Show {num}
                         </option>
                     ))}
@@ -271,22 +271,9 @@ export default function DataTable({
                         />
                         <button
                             type="submit"
-                            className="px-2 btn btn-sm btn-primary"
+                            className="px-2 btn btn-sm bg-gray-500 text-white btn-outline"
                         >
-                            <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                fill="none"
-                                viewBox="0 0 24 24"
-                                strokeWidth="1.5"
-                                stroke="currentColor"
-                                className="size-4"
-                            >
-                                <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
-                                />
-                            </svg>
+                            <i className="fa-solid fa-magnifying-glass"></i>
                         </button>
                         {showExport && (
                             <button
